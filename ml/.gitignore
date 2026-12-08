@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.csv
+*.zip
+*.pkl
+*.joblib
+.DS_Store
